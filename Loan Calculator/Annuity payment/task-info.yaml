@@ -1,0 +1,17 @@
+type: edu
+files:
+  - name: creditcalc/creditcalc.py
+    visible: true
+    learner_created: false
+  - name: test/__init__.py
+    learner_created: false
+  - name: test/tests.py
+    learner_created: false
+  - name: tests.py
+    learner_created: false
+feedback_link: https://hyperskill.org/projects/90/stages/502/implement#comment
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Sun, 24 May 2026 10:50:37 UTC"
+record: -1
